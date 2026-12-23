@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakalabakthula Sai Sashank — AI/ML & Full-Stack Engineer</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Tailwind Configuration for Custom Dark Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            bg: '#0d1117',
+            card: '#161b22',
+            border: '#30363d',
+            accent: '#58a6ff',
+            accentHover: '#79c0ff',
+            indigoAccent: '#818cf8',
+            textPrimary: '#e6edf3',
+            textSecondary: '#8b949e',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Subtle scrollbar styling for dark theme */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0d1117;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #30363d;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #484f58;
+    }
+  </style>
+</head>
+<body class="bg-bg text-textPrimary font-sans antialiased selection:bg-accent/30 selection:text-textPrimary">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-bg/85 backdrop-blur-md border-b border-border">
+    <div class="max-w-5xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#top" class="font-mono text-lg font-semibold tracking-tight text-textPrimary hover:text-accent transition-colors">
+        Sashank<span class="text-accent">.</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden sm:flex items-center gap-7 text-sm font-medium text-textSecondary">
+        <a href="#projects" class="hover:text-textPrimary transition-colors">Projects</a>
+        <a href="#skills" class="hover:text-textPrimary transition-colors">Skills</a>
+        <a href="#education" class="hover:text-textPrimary transition-colors">Education</a>
+        <a href="#contact" class="hover:text-textPrimary transition-colors">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        id="mobileMenuBtn"
+        aria-label="Toggle Menu"
+        class="sm:hidden p-2 rounded-lg border border-border text-textSecondary hover:text-textPrimary hover:bg-card transition-colors"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden sm:hidden border-t border-border bg-card px-5 py-3 space-y-2 text-sm font-medium">
+      <a href="#projects" class="block py-2 text-textSecondary hover:text-textPrimary">Projects</a>
+      <a href="#skills" class="block py-2 text-textSecondary hover:text-textPrimary">Skills</a>
+      <a href="#education" class="block py-2 text-textSecondary hover:text-textPrimary">Education</a>
+      <a href="#contact" class="block py-2 text-textSecondary hover:text-textPrimary">Contact</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="max-w-5xl mx-auto px-5 sm:px-6">
+
+    <!-- 1. Hero Section -->
+    <section class="py-20 sm:py-28 flex flex-col items-start">
+      <span class="inline-flex items-center gap-2 font-mono text-xs text-accent bg-accent/10 border border-accent/25 px-3 py-1 rounded-full mb-6">
+        <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+        Open to AI/ML &amp; Full-Stack Opportunities
+      </span>
+
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-textPrimary leading-tight">
+        Sakalabakthula Sai Sashank
+      </h1>
+
+      <h2 class="mt-3 text-xl sm:text-2xl font-medium text-indigoAccent font-mono">
+        AI/ML &amp; Full-Stack Engineer
+      </h2>
+
+      <p class="mt-6 max-w-2xl text-base sm:text-lg text-textSecondary leading-relaxed">
+        B.Tech CSE graduate (2026) building production-ready RAG systems, LLM tooling, and scalable backend APIs.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="mt-9 flex flex-wrap items-center gap-3.5">
+        <a
+          href="#projects"
+          class="px-5 py-2.5 rounded-lg bg-accent text-bg font-semibold text-sm hover:bg-accentHover transition-colors"
+        >
+          View Projects
+        </a>
+        <a
+          href="https://github.com/sashanksai0430"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-card border border-border text-textPrimary font-medium text-sm hover:border-textSecondary transition-colors"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          GitHub
+        </a>
+        <a
+          href="#contact"
+          class="px-5 py-2.5 rounded-lg border border-border text-textSecondary font-medium text-sm hover:text-textPrimary hover:border-textSecondary transition-colors"
+        >
+          Contact Me
+        </a>
+      </div>
+    </section>
+
+    <hr class="border-border" />
+
+    <!-- 2. Featured Projects Section -->
+    <section id="projects" class="py-16 sm:py-20 scroll-mt-16">
+      <div class="mb-10">
+        <p class="font-mono text-xs text-accent uppercase tracking-widest mb-2">Portfolio</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-textPrimary">Featured Projects</h2>
+        <p class="mt-2 text-textSecondary text-sm sm:text-base">
+          Selected AI systems, RAG pipelines, and full-stack software engineering builds.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Project 1 -->
+        <article class="group bg-card border border-border rounded-xl p-6 flex flex-col justify-between hover:border-accent/60 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <h3 class="text-lg font-semibold text-textPrimary group-hover:text-accent transition-colors">
+                DocuMind RAG Engine
+              </h3>
+              <a
+                href="https://github.com/sashanksai0430"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="DocuMind RAG Engine GitHub"
+                class="text-textSecondary hover:text-textPrimary transition-colors shrink-0"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+            <p class="text-sm text-textSecondary leading-relaxed mb-5">
+              End-to-end retrieval-augmented generation pipeline featuring document ingestion, chunking, vector indexing, and clickable source citations to eliminate hallucinations.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">FastAPI</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">ChromaDB</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Claude API</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="group bg-card border border-border rounded-xl p-6 flex flex-col justify-between hover:border-accent/60 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <h3 class="text-lg font-semibold text-textPrimary group-hover:text-accent transition-colors">
+                GuardDoc
+              </h3>
+              <a
+                href="https://github.com/sashanksai0430"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GuardDoc GitHub"
+                class="text-textSecondary hover:text-textPrimary transition-colors shrink-0"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+            <p class="text-sm text-textSecondary leading-relaxed mb-5">
+              Privacy-focused offline RAG system running completely locally for secure document Q&amp;A without sending data to external APIs.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Ollama</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">ChromaDB</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">FastAPI</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Python</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="group bg-card border border-border rounded-xl p-6 flex flex-col justify-between hover:border-accent/60 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <h3 class="text-lg font-semibold text-textPrimary group-hover:text-accent transition-colors">
+                Agentic RAG Guardrails
+              </h3>
+              <a
+                href="https://github.com/sashanksai0430"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Agentic RAG Guardrails GitHub"
+                class="text-textSecondary hover:text-textPrimary transition-colors shrink-0"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+            <p class="text-sm text-textSecondary leading-relaxed mb-5">
+              Safety and reliability layer engineered to detect and prevent hallucinations, prompt injections, and off-topic queries in production LLM workflows.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Agentic RAG</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">LLM Security</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="group bg-card border border-border rounded-xl p-6 flex flex-col justify-between hover:border-accent/60 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <h3 class="text-lg font-semibold text-textPrimary group-hover:text-accent transition-colors">
+                AI App Compiler &amp; Generator
+              </h3>
+              <a
+                href="https://github.com/sashanksai0430"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="AI App Compiler & Generator GitHub"
+                class="text-textSecondary hover:text-textPrimary transition-colors shrink-0"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+            <p class="text-sm text-textSecondary leading-relaxed mb-5">
+              Prompt-to-app tooling that orchestrates LLM prompts, validates generated code, and transforms natural language into working software.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">LLMs</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Automation</span>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="group bg-card border border-border rounded-xl p-6 flex flex-col justify-between hover:border-accent/60 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <h3 class="text-lg font-semibold text-textPrimary group-hover:text-accent transition-colors">
+                GraphRAG Knowledge Base
+              </h3>
+              <a
+                href="https://github.com/sashanksai0430"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GraphRAG Knowledge Base GitHub"
+                class="text-textSecondary hover:text-textPrimary transition-colors shrink-0"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+            <p class="text-sm text-textSecondary leading-relaxed mb-5">
+              Graph-enhanced retrieval system built to handle complex multi-hop reasoning queries beyond standard vector similarity search.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Neo4j</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">GraphRAG</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Python</span>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="group bg-card border border-border rounded-xl p-6 flex flex-col justify-between hover:border-accent/60 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <h3 class="text-lg font-semibold text-textPrimary group-hover:text-accent transition-colors">
+                Library Management System / TaskCLI
+              </h3>
+              <a
+                href="https://github.com/sashanksai0430"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Library Management System and TaskCLI GitHub"
+                class="text-textSecondary hover:text-textPrimary transition-colors shrink-0"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                </svg>
+              </a>
+            </div>
+            <p class="text-sm text-textSecondary leading-relaxed mb-5">
+              Full-stack web application and modular CLI tool demonstrating core software engineering fundamentals, REST APIs, and clean architecture.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Java</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">Spring Boot</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">React.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-bg border border-border text-textSecondary">MySQL</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="border-border" />
+
+    <!-- 3. Technical Skills Section -->
+    <section id="skills" class="py-16 sm:py-20 scroll-mt-16">
+      <div class="mb-10">
+        <p class="font-mono text-xs text-accent uppercase tracking-widest mb-2">Stack</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-textPrimary">Technical Skills</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <!-- Skill Category 1 -->
+        <div class="bg-card border border-border rounded-xl p-6">
+          <h3 class="font-mono text-sm font-semibold text-indigoAccent mb-4">AI &amp; LLM Systems</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">RAG</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">LangChain</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">ChromaDB</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Ollama</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Neo4j (GraphRAG)</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Claude API</span>
+          </div>
+        </div>
+
+        <!-- Skill Category 2 -->
+        <div class="bg-card border border-border rounded-xl p-6">
+          <h3 class="font-mono text-sm font-semibold text-indigoAccent mb-4">Languages</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Python</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Java</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">TypeScript</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">SQL</span>
+          </div>
+        </div>
+
+        <!-- Skill Category 3 -->
+        <div class="bg-card border border-border rounded-xl p-6">
+          <h3 class="font-mono text-sm font-semibold text-indigoAccent mb-4">Web &amp; Backend</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">FastAPI</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Spring Boot</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">React.js</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">MySQL</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">REST APIs</span>
+          </div>
+        </div>
+
+        <!-- Skill Category 4 -->
+        <div class="bg-card border border-border rounded-xl p-6">
+          <h3 class="font-mono text-sm font-semibold text-indigoAccent mb-4">Cloud &amp; Tools</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Git</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Docker</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">AWS (Certified Cloud Practitioner)</span>
+            <span class="px-3 py-1.5 rounded-lg bg-bg border border-border text-xs sm:text-sm text-textPrimary">Salesforce Associate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-border" />
+
+    <!-- 4. Education & Certifications Section -->
+    <section id="education" class="py-16 sm:py-20 scroll-mt-16">
+      <div class="mb-10">
+        <p class="font-mono text-xs text-accent uppercase tracking-widest mb-2">Background</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-textPrimary">Education &amp; Certifications</h2>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Education Card -->
+        <div class="bg-card border border-border rounded-xl p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <h3 class="text-lg font-semibold text-textPrimary">B.Tech in Computer Science and Engineering</h3>
+            <p class="text-sm text-textSecondary mt-1">KL University, Vijayawada</p>
+          </div>
+          <div class="flex flex-wrap sm:flex-col sm:items-end gap-2 font-mono text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-accent/10 text-accent border border-accent/25">Oct 2026</span>
+            <span class="text-textSecondary">CGPA: 8.0+</span>
+          </div>
+        </div>
+
+        <!-- Certifications Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-card border border-border rounded-xl p-5 flex items-center gap-4">
+            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/25 flex items-center justify-center text-accent shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-semibold text-sm text-textPrimary">AWS Certified Cloud Practitioner</h4>
+              <p class="text-xs text-textSecondary mt-0.5">Amazon Web Services</p>
+            </div>
+          </div>
+
+          <div class="bg-card border border-border rounded-xl p-5 flex items-center gap-4">
+            <div class="w-10 h-10 rounded-lg bg-indigoAccent/10 border border-indigoAccent/25 flex items-center justify-center text-indigoAccent shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-semibold text-sm text-textPrimary">Salesforce Associate</h4>
+              <p class="text-xs text-textSecondary mt-0.5">Salesforce Certified</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-border" />
+
+    <!-- 5. Contact / Footer Section -->
+    <footer id="contact" class="py-16 sm:py-20 scroll-mt-16">
+      <div class="bg-card border border-border rounded-2xl p-8 sm:p-10 text-center flex flex-col items-center">
+        <p class="font-mono text-xs text-accent uppercase tracking-widest mb-2">Get in Touch</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-textPrimary">Let&apos;s build something reliable.</h2>
+        <p class="mt-3 max-w-xl text-sm sm:text-base text-textSecondary leading-relaxed">
+          Open to entry-level AI/ML, Backend, Full-Stack, and Remote AI Evaluation roles.
+        </p>
+
+        <div class="mt-7 flex flex-wrap justify-center gap-3.5">
+          <button
+            id="copyEmailBtn"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-accent text-bg font-semibold text-sm hover:bg-accentHover transition-colors"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+            </svg>
+            <span id="copyEmailText">Copy Email / Get in Touch</span>
+          </button>
+
+          <a
+            href="https://github.com/sashanksai0430"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-bg border border-border text-textPrimary font-medium text-sm hover:border-textSecondary transition-colors"
+          >
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            github.com/sashanksai0430
+          </a>
+        </div>
+
+        <!-- Subtle Toast Notification -->
+        <p id="copyToast" class="mt-4 font-mono text-xs text-accent opacity-0 transition-opacity duration-300">
+          Email copied to clipboard! (Replace placeholder email in index.html)
+        </p>
+      </div>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-textSecondary font-mono">
+        <p>&copy; <span id="currentYear"></span> S Sai Shashank. All rights reserved.</p>
+        <p>Built with HTML, Tailwind CSS &amp; dark-mode minimalism.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Minimal JavaScript for Interactivity -->
+  <script>
+    // Set current copyright year dynamically
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Copy email placeholder to clipboard using execCommand for iframe compatibility
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const copyEmailText = document.getElementById('copyEmailText');
+    const copyToast = document.getElementById('copyToast');
+
+    copyEmailBtn.addEventListener('click', () => {
+      const emailToCopy = 'your.email@example.com'; // Replace with your actual email address
+      const tempInput = document.createElement('textarea');
+      tempInput.value = emailToCopy;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+
+      try {
+        document.execCommand('copy');
+        copyEmailText.textContent = 'Email Copied!';
+        copyToast.classList.remove('opacity-0');
+        setTimeout(() => {
+          copyEmailText.textContent = 'Copy Email / Get in Touch';
+          copyToast.classList.add('opacity-0');
+        }, 2800);
+      } catch (err) {
+        copyEmailText.textContent = emailToCopy;
+      } finally {
+        document.body.removeChild(tempInput);
+      }
+    });
+  </script>
+</body>
+</html>
